@@ -10,3 +10,5 @@ Radis participates in GSoC as part of the OpenAstronomy organization.
 
 ## Proposals for GSoC 2020
 * [GSOC-2020 Application-RADIS-Aditya Bharadwaj: (Atmospheric Interface to the RADIS Spectral Code)](https://github.com/radis/radis/wiki/GSOC-2020-Application-RADIS-Aditya-Bharadwaj:-(Atmospheric-Interface-to-the-RADIS-Spectral-Code))
+
+* [GSOC 2020 Application RADIS Pankaj Mishra: Accelerate Synthetic Spectra Calculations](https://github.com/radis/radis/wiki/GSOC-2020-Application-RADIS-Pankaj-Mishra:-Accelerate-Synthetic-Spectra-Calculations)
