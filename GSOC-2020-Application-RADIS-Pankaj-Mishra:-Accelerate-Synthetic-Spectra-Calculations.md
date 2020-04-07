@@ -321,7 +321,7 @@ In addition to this, I have also contributed to the sunpy repository with the fo
 <h2>REFERENCES </h2>
 
 
-_[1] RADIS: A nonequilibrium line-by-line radiative code for CO2 and HITRAN-like database species, E. Pannier & C. O. Laux,  _[doi.org/10.1016/j.jqsrt.2018.09.027](https://doi.org/10.1016/j.jqsrt.2018.09.027)_
+_[1] RADIS: A nonequilibrium line-by-line radiative code for CO2 and HITRAN-like database species, E. Pannier & C. O. Laux,  [doi.org/10.1016/j.jqsrt.2018.09.027](https://doi.org/10.1016/j.jqsrt.2018.09.027)_
 
 _[2] A discrete integral transform for rapid spectral synthesis , D. v.d. Bekerom & E. Pannier (in preparation)_
 
