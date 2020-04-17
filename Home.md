@@ -1,7 +1,14 @@
 Welcome to the radis wiki!
 
 
-## Google Summer of Code
+# Development Tips
+
+## Refactor commits
+
+See the [EinsteinPy guide on how to refactor Commits](https://github.com/einsteinpy/einsteinpy/wiki/How-to-refactor-commits) 
+
+
+# Google Summer of Code
 
 Radis participates in GSoC as part of the OpenAstronomy organization. 
 
