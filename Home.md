@@ -3,7 +3,11 @@ Welcome to the radis wiki!
 
 # Development Tips
 
-## Refactor commits
+### Git Workflow
+
+- Have a look at the [Astropy Development Workflow](https://docs.astropy.org/en/latest/development/workflow/development_workflow.html#development-workflow). We should use something very similar here. 
+
+### Refactor commits
 
 See the [EinsteinPy guide on how to refactor Commits](https://github.com/einsteinpy/einsteinpy/wiki/How-to-refactor-commits) 
 
