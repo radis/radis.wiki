@@ -7,8 +7,9 @@ We're still working on crafting our development plan. In the meantime see :
 
 - the [Long term TODO List](https://github.com/radis/radis/issues/53) 
 
-- Extension to non-Voigt profiles / line-mixing. These are particularly at high pressure. See for instance [Alberti 2015](https://orbit.dtu.dk/files/117613974/INFUB_Fulltext.pdf)
+- Extension to non-Voigt profiles / line-mixing. These are particularly important at high pressure. See for instance [Alberti 2015](https://orbit.dtu.dk/files/117613974/INFUB_Fulltext.pdf)
 
+(news 2021) RADIS now has a Development Plan draft. Have a look on our 💬 Slack [#roadmap](https://radis-radiation.slack.com/archives/C014RGS3Z6E)
 
 
 ---
@@ -34,9 +35,21 @@ We're still working on crafting our development plan. In the meantime see :
 Radis participates in GSoC as part of the OpenAstronomy organization. 
 
 * [GSoC Guidelines](https://openastronomy.org/gsoc/student_guidelines.html) - read this first and follow the instructions!
+
+### GSoC 2021
+
+The RADIS team is currently writing some GSoC 2021 Project proposals. Some ideas :
+- https://github.com/radis/radis/issues/34 
+- https://github.com/radis/radis-benchmark/issues/5
+- https://github.com/radis/radis/issues/144
+- https://github.com/radis/radis/issues/153
+
+
+### GSoC 2020
+
 * [GSoC 2020 Project Ideas](http://openastronomy.org/gsoc/gsoc2020) (then search for `radis` projects)
 
-### Proposals for GSoC 2020
+Proposals : 
 * [GSOC-2020 Application-RADIS-Aditya Bharadwaj: (Atmospheric Interface to the RADIS Spectral Code)](https://github.com/radis/radis/wiki/GSOC-2020-Application-RADIS-Aditya-Bharadwaj:-(Atmospheric-Interface-to-the-RADIS-Spectral-Code))
 
 * [GSOC 2020 Application RADIS Pankaj Mishra: Accelerate Synthetic Spectra Calculations](https://github.com/radis/radis/wiki/GSOC-2020-Application-RADIS-Pankaj-Mishra:-Accelerate-Synthetic-Spectra-Calculations)  [accepted ✔️] 
