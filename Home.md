@@ -1,5 +1,6 @@
 Welcome to the radis wiki!
 
+![](https://github.com/radis/radis/blob/develop/docs/radis_ico.png?raw=true)
 
 # Development Plan
 
@@ -31,6 +32,8 @@ We're still working on crafting our development plan. In the meantime see :
 # OpenAstronomy 
 
 ## Google Summer of Code
+
+![](https://wiki.osgeo.org/images/5/50/GSoC2016Logo.jpg)
 
 Radis participates in GSoC as part of the OpenAstronomy organization. 
 
