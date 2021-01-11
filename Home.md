@@ -46,6 +46,7 @@ The RADIS team is currently writing some GSoC 2021 Project proposals. Some ideas
 - https://github.com/radis/radis-benchmark/issues/5
 - https://github.com/radis/radis/issues/144
 - https://github.com/radis/radis/issues/153
+- https://github.com/radis/radis/issues/118
 
 
 ### GSoC 2020
