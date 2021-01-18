@@ -46,7 +46,7 @@ The RADIS team is currently writing some GSoC 2021 Project proposals. Some ideas
 - GPU for nonequilibrium. See GPU Roadmap https://github.com/radis/radis/issues/144
 - Automatic differentiation for tuning uncertain molecular data and/or computing exact Jacobian spectra. https://github.com/radis/radis/issues/153
 - Performance: reduce Memory usage https://github.com/radis/radis/issues/118
-- Read more line databases, in particular interface to ChiantiPy : https://github.com/radis/radis/issues/34  
+- Read more line databases, in particular interface to ExoMol and ChiantiPy : https://github.com/radis/radis/issues/34  
 
 
 ### GSoC 2020
