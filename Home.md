@@ -42,11 +42,11 @@ Radis participates in GSoC as part of the OpenAstronomy organization.
 ### GSoC 2021
 
 The RADIS team is currently writing some GSoC 2021 Project proposals. Some ideas :
-- https://github.com/radis/radis/issues/34 
-- https://github.com/radis/radis-benchmark/issues/5
-- https://github.com/radis/radis/issues/144
-- https://github.com/radis/radis/issues/153
-- https://github.com/radis/radis/issues/118
+- Optimize which Lineshape engine to use (LDM/historical) depending on the spectrum type : https://github.com/radis/radis-benchmark/issues/5
+- GPU for nonequilibrium. See GPU Roadmap https://github.com/radis/radis/issues/144
+- Automatic differentiation for tuning uncertain molecular data and/or computing exact Jacobian spectra. https://github.com/radis/radis/issues/153
+- Performance: reduce Memory usage https://github.com/radis/radis/issues/118
+- Read more line databases, in particular interface to ChiantiPy : https://github.com/radis/radis/issues/34  
 
 
 ### GSoC 2020
