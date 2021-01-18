@@ -39,7 +39,7 @@ Radis participates in GSoC as part of the OpenAstronomy organization.
 
 * [GSoC Guidelines](https://openastronomy.org/gsoc/student_guidelines.html) - read this first and follow the instructions!
 
-### GSoC 2021
+### 💡 Ideas for GSoC 2021
 
 The RADIS team is currently writing some GSoC 2021 Project proposals. Some ideas :
 - Optimize which Lineshape engine to use (LDM/historical) depending on the spectrum type : https://github.com/radis/radis-benchmark/issues/5
