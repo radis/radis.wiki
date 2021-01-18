@@ -48,6 +48,7 @@ The RADIS team is currently writing some GSoC 2021 Project proposals. Some ideas
 - Performance: reduce Memory usage https://github.com/radis/radis/issues/118
 - Read more line databases, in particular interface to ExoMol and ChiantiPy : https://github.com/radis/radis/issues/34  
 
+See all [💡 GSOC 2021 ideas](https://github.com/radis/radis/issues?q=is%3Aissue+label%3A%F0%9F%92%A1gsoc2021)
 
 ### GSoC 2020
 
