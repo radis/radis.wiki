@@ -47,7 +47,7 @@ The RADIS team is currently writing some [💡 GSOC 2021 project proposals](http
 - Automatic differentiation for tuning uncertain molecular data and/or computing exact Jacobian spectra. https://github.com/radis/radis/issues/153
 - Performance: reduce Memory usage https://github.com/radis/radis/issues/118
 - Read more line databases, in particular interface to ExoMol and ChiantiPy : https://github.com/radis/radis/issues/34  
-
+- RADIS for Big Data : switch to lazy database librairies like Vaex, stream the database to spectra "on-the-fly" 
 
 ### GSoC 2020
 
