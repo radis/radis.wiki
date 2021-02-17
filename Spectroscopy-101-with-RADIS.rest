@@ -1,0 +1,51 @@
+Spectroscopy 101 with RADIS
+===========================
+
+*Building the tutorial*
+
+
+Content
+=======
+
+Discovering spectroscopy : 
+
+- "Is Blue Hotter than Red" ? The case of the CH lines in a flame, and discrete spectral content.
+- "If you point a spectrometer to the sun what do you see ?" Planck's law  vs spectral content,  saturation, etc.
+
+The physics behind : 
+
+- "Non harmonics" : rotational and vibration spectra in molecules
+- "Look at the bandhead" : exploring P, Q, R branches. CO is a good example, with transition from low temperature almost symmetric rotational spectra to to high temperature bandheads. 
+- "Measure a temperature from afar" : fitting spectra in molecules 
+
+Advanced : 
+
+- "More than one temperature ?" Discovering nonequilibrium and non-Boltzmann distributions
+
+
+Atmosphere science :
+ 
+- "Radiative forcing" : atmospheric spectra, radiative forcing and the different temperatures isolines. Ex with a `CO2 model <https://github.com/radis/radis-examples#2-radiative-forcing-of-co2>`__ and building the spectrum as altitude increases
+- "Are CO2 lines saturated ?" : an answer using RADIS to a common pitfall among climate skeptics 
+
+
+
+Ressources
+==========
+
+Physics
+-------
+
+- `HITRAN 1996 <https://www.cfa.harvard.edu/hitran/Download/HITRAN96.pdf>`__ Appendix for most equations
+
+
+Tutorial
+--------
+
+- use `RADIS-Lab <https://radis.github.io/radis-lab/>`__ for demos ? 
+
+
+Inspiration
+-----------
+
+- `astropy tutorials <https://learn.astropy.org/tutorials.html>`__ (more focused on the code, though)
