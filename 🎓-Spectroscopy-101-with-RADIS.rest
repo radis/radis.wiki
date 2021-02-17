@@ -44,6 +44,8 @@ Physics
 -------
 
 - `HITRAN 1996 <https://www.cfa.harvard.edu/hitran/Download/HITRAN96.pdf>`__ Appendix for most equations
+- Herzberg II, Infrared and Raman Spectra of Diatomic Molecules
+- Hanson, Optical Diagnostics etc.
 
 
 Tutorial
