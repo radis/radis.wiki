@@ -9,31 +9,31 @@ Content
 
 Discovering spectroscopy : 
 
-- "Blue is Hotter than Red" : Wien's Law in blackbody radiation.  
-- "Is Blue Always Hotter than Red" ? The case of the CH lines in a (blue) flame : discrete spectral content, and beyond the Planck's law.
-- "If you point a spectrometer to the sun what do you see ?" Lineshape broadening, saturation, and connecting spectrometer and Planck's law.
+- *"Blue is Hotter than Red"* : Wien's Law in blackbody radiation.  
+- *"Is Blue Always Hotter than Red"* ? The case of the CH lines in a (blue) flame : discrete spectral content, and beyond the Planck's law.
+- *"If you point a spectrometer to the sun do you see Hydrogen ?"* Lineshape broadening, saturation, and connecting spectrometer and Planck's law.
 
 The physics behind : 
 
-- "Non harmonics" : rotational and vibration spectra in molecules
-- "Look at the bandhead" : exploring P, Q, R branches. CO is a good example, with transition from low temperature almost symmetric rotational spectra to to high temperature bandheads. 
-- "Measure a temperature from afar" : fitting spectra in molecules 
+- *"Non harmonics"* : rotational and vibration spectra in molecules
+- *"Look at the bandhead"* : exploring P, Q, R branches. CO is a good example, with transition from low temperature almost symmetric rotational spectra to to high temperature bandheads. 
+- *"Measure a temperature from afar"* : fitting spectra in molecules 
 
 Radiative transfer : 
 
 - Radiative Transfer Equation : analytical solution to a homogeneous column.
-- "Not everything is black or white" : self-absorption, optically thin and grey-bodies. 
+- *"Not everything is black or white"* : self-absorption, optically thin and grey-bodies. 
 
 
 Advanced : 
 
-- "More than one temperature ?" Discovering nonequilibrium and non-Boltzmann distributions
+- *"More than one temperature ?"* Discovering nonequilibrium and non-Boltzmann distributions
 
 
 Atmosphere science :
  
-- "Radiative forcing" : atmospheric spectra, radiative forcing and the different temperatures isolines. Ex with a `CO2 model <https://github.com/radis/radis-examples#2-radiative-forcing-of-co2>`__ and building the spectrum as altitude increases
-- "Are CO2 lines saturated ?" : an answer using RADIS to a common pitfall among climate skeptics 
+- *"Radiative forcing"* : atmospheric spectra, radiative forcing and the different temperatures isolines. Ex with a `CO2 model <https://github.com/radis/radis-examples#2-radiative-forcing-of-co2>`__ and building the spectrum as altitude increases
+- *"Are CO2 lines saturated ?"* : an answer using RADIS to a common pitfall among climate skeptics 
 
 
 
