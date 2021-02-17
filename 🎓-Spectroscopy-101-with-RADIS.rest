@@ -14,6 +14,7 @@ Discovering spectroscopy :
 - *"If you point a spectrometer to the sun do you see Hydrogen ?"* Lineshape broadening, saturation, and connecting spectrometer and Planck's law.
 
 Historical : 
+
 - *"The Ultraviolet catastrophe"* : deriving Planck's law
 
 The physics behind : 
