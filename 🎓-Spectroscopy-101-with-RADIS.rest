@@ -13,9 +13,12 @@ Discovering spectroscopy :
 - *"Is Blue Always Hotter than Red"* ? The case of the CH lines in a (blue) flame : discrete spectral content, and beyond the Planck's law.
 - *"If you point a spectrometer to the sun do you see Hydrogen ?"* Lineshape broadening, saturation, and connecting spectrometer and Planck's law.
 
+Historical : 
+- *"The Ultraviolet catastrophe"* : deriving Planck's law
+
 The physics behind : 
 
-- *"Non harmonics"* : rotational and vibration spectra in molecules
+- *"Non harmonics"* : rotational and vibrational energies in molecules
 - *"Look at the bandhead"* : exploring P, Q, R branches. CO is a good example, with transition from low temperature almost symmetric rotational spectra to to high temperature bandheads. 
 - *"Measure a temperature from afar"* : fitting spectra in molecules 
 
