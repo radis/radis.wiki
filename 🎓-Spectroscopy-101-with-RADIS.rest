@@ -1,5 +1,5 @@
-Spectroscopy 101 with RADIS
-===========================
+🎓 Spectroscopy 101 with RADIS
+==============================
 
 *Building the tutorial*
 
