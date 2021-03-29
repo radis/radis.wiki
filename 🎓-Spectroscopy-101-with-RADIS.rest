@@ -7,6 +7,12 @@
 Content
 =======
 
+First tutorials in https://github.com/radis/spectro101 
+
+
+Content Ideas
+=============
+
 Discovering spectroscopy : 
 
 - *"Blue is Hotter than Red"* : Wien's Law in blackbody radiation.  
