@@ -19,9 +19,9 @@ To overcome this drawback Radis came up with a unique approach called the DLM (D
 
 We have an `optimization` parameter to select the method to use to calculate the spectrum. We have 3 methods to calculate the broadening -
 
-**None**: The Legacy method is used to calculate the lineshape.<br>
-**simple**: DLM optimization is used where weights are equal to their relative position in the grid.<br>
-**min-RMS**: Similar to simple but weights are optimized by analytical minimization of the RMS error. (Default)<br>
+`None`: The Legacy method is used to calculate the lineshape.<br>
+`simple`: DLM optimization is used where weights are equal to their relative position in the grid.<br>
+`min-RMS`: Similar to simple but weights are optimized by analytical minimization of the RMS error. (Default)<br>
 
 Performance-wise **simple** and **min-RMS** methods are quite similar but both of these perform very differently compared to the **None** method when the number of lines is less.
 
@@ -43,9 +43,9 @@ In this part, I describe my current understanding of the RADIS code, what it doe
 Radis loads data from line databases like HITRAN(up to 700K), HITEMP(up to 2000K), CDSD-4000 (up to 4000K). As temperature increases, the number of lines also increases so the computation becomes expensive. The major bottleneck of the whole spectrum calculation is the line broadening calculation. <br>
 In broadening we basically loop over all lines, calculate the lineshape, and return the sum of the absorption coefficient (in equilibrium) or absorption and emission coefficient (in non-equilibrium). The broadening calculation takes place in the lbl module, broadening.py file. The parameters on which the performance relies are the optimization method and also the broadening method to some extent. The broadening method is of 3 types- 
 
-**Voigt**:  Analytical approximation of Voigt Profile<br>
-**Convolve**: Integral convolution of Lorentzian and Gaussian Profile<br>
-**FFT**: Fast Fourier Transform, convolution is calculated in Fourier Space<br>
+`Voigt`:  Analytical approximation of Voigt Profile<br>
+`Convolve`: Integral convolution of Lorentzian and Gaussian Profile<br>
+`FFT`: Fast Fourier Transform, convolution is calculated in Fourier Space<br>
 
 If we see each block for the calculation of equilibrium and non-equilibrium spectrum, we will get to know about its effect on the performance of calculating broadening. The `_calc_broadening()` is the bottleneck step of the whole operation. If we compare it with other functions like `_calc_broadening_HWHM()`  (calculates the broadening HWHM for all the lines), `_calculate_pseudo_continuum()` (finds weak lines and adds them in pseudo-continuum), all these processes don’t affect much in the performance of the whole broadening process, so all parameters associated to it can be ignored and we can simply go ahead with `_calc_broadening()` step.
 
@@ -269,8 +269,8 @@ Currently, I don’t have any other commitments from May to July and also my col
 
 # REFERENCES
 
-[1] RADIS: A nonequilibrium line-by-line radiative code for CO2 and HITRAN-like database species [doi.org/10.1016/j.jqsrt.2018.09.027](https://www.sciencedirect.com/science/article/abs/pii/S0022407318305867?via%3Dihub)
+_[1] RADIS: A nonequilibrium line-by-line radiative code for CO2 and HITRAN-like database species [doi.org/10.1016/j.jqsrt.2018.09.027](https://www.sciencedirect.com/science/article/abs/pii/S0022407318305867?via%3Dihub)_
 
-[2] A discrete integral transform for rapid spectral synthesis, D. v.d. Bekerom & E. Pannier  [doi:10.1016/j.jqsrt.2020.107476](https://ui.adsabs.harvard.edu/abs/2021JQSRT.26107476V/abstract)
+_[2] A discrete integral transform for rapid spectral synthesis, D. v.d. Bekerom & E. Pannier  [doi:10.1016/j.jqsrt.2020.107476](https://ui.adsabs.harvard.edu/abs/2021JQSRT.26107476V/abstract)_
 
-[3] E. Whiting, An empirical approximation to the Voigt profile, Journal of Quantitative Spectroscopy and Radiative Transfer 8 (6) (1968) 1379–1384, ISSN 00224073, [doi:10.1016/0022-4073(68)90081-2](https://www.sciencedirect.com/science/article/abs/pii/0022407368900812).
+_[3] E. Whiting, An empirical approximation to the Voigt profile, Journal of Quantitative Spectroscopy and Radiative Transfer 8 (6) (1968) 1379–1384, ISSN 00224073, [doi:10.1016/0022-4073(68)90081-2](https://www.sciencedirect.com/science/article/abs/pii/0022407368900812)._
