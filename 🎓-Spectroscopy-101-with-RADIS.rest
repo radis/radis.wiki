@@ -38,6 +38,7 @@ Radiative transfer :
 Advanced : 
 
 - lineshapes  :  Lorentzian theory, line mixing, continuum 
+- relationship between Linestrengths, Einstein coefficients
 - C-k models
 - *"More than one temperature ?"* Discovering nonequilibrium and non-Boltzmann distributions
 
