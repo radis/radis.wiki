@@ -1,5 +1,5 @@
 # Personal Information
-* Name: Tran Huu Nhat Huy
+* Name: Tran Huu Nhat Huy (Trần Hữu Nhật Huy)
 * Age: 22
 * Time-zone: UTC + 09:00
 * GitHub ID: [TranHuuNhatHuy](https://github.com/TranHuuNhatHuy)
