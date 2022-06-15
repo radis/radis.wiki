@@ -173,3 +173,22 @@ All of these make me believe I am most suitable and qualified to this project. I
 1. **Development commitment**: while waiting for the results, I will finish the major pull request Add parsers to HITRAN classes which I opened and is currently under development., while actively acquiring insights about spectroscopy applications, in order to strengthen my understanding in spectroscopy and RADIS codebase for upcoming works. Upon being selected, I hereby pledge to fully commit my time and effort for deliverance of high-quality development towards RADIS. Acknowledging that my spectroscopy knowledge is not yet sufficient, I am willing to commit more time to learn and gain better understanding in the field. This will be done by interacting with the spectroscopists and researchers in the RADIS community. I will follow the guidance given by mentors, and actively ask questions if needed.
 2. **Time commitment**: up to August, I can commit 20-25 hours per week, and I am willing to allocate up to 30-35 hours if needed to ensure the schedule whenever there is a possibility of delaying progress. Starting August, I will be in my summer break and I can totally focus on the project, with up to 40-45 hours (about 6 hours per day) of commitment. In addition, if I am caught up with any work, regardless of reasons and circumstances, which might potentially miss a deadline or a weekly meeting, I will inform the mentors as soon as possible and propose a plan to adjust the progress.
 3. **Integrity commitment**: I hereby state that all the information provided in this proposal is true, and willing to provide any proof if needed.
+
+# References
+[1] Pavia, D. L., Lampman, G. M., Kriz, G. S., & Vyvyan, J. A. (2014). Introduction to spectroscopy. Cengage learning.
+
+[2] Pannier, E., &amp; Laux, C. O. (2019). Radis: A nonequilibrium line-by-line radiative code for CO2 and HITRAN-like database species. Journal of Quantitative Spectroscopy and Radiative Transfer, 222-223, 12–25. https://doi.org/10.1016/j.jqsrt.2018.09.027
+
+[3] RADIS 0.12.0 Documentation. (n.d.). Retrieved April 9, 2022, from: https://radis.readthedocs.io/en/latest/
+
+[4] Radis. Multi-temperature Fit - RADIS 0.12.1 documentation. (n.d.). Retrieved April 17, 2022, from: https://radis.readthedocs.io/en/latest/auto_examples/plot_multi_temperature_fit.html 
+
+[5] Radis. (n.d.). GSOC 2021 application Radis Anand Kumar: Automatic Lineshape Engine · Radis/Radis Wiki. GitHub. Retrieved April 19, 2022, from: https://github.com/radis/radis/wiki/GSOC-2021-Application-RADIS-Anand-Kumar:-Automatic-Lineshape-Engine
+
+[6] Radis. (n.d.). GSOC 2021 application Radis Gagan Aryan: Reduce memory usage · Radis/Radis Wiki. Retrieved April 13, 2022, from: https://github.com/radis/radis/wiki/GSOC-2021-Application-RADIS-Gagan-Aryan:-Reduce-Memory-Usage 
+
+[7] The #1 Free Space MMORPG: Play here now! (n.d.). Retrieved April 14, 2022, from: https://www.eveonline.com/ 
+
+[8] Kerbal Space Program. (n.d.). Retrieved April 14, 2022, from: https://www.kerbalspaceprogram.com/ 
+
+[9] Gomes, J. M., & Papaderos, P. (2017). Fitting Analysis using Differential evolution Optimization (FADO): Spectral population synthesis through genetic optimization under self-consistency boundary conditions. Astronomy & Astrophysics, 603, A63.
