@@ -261,7 +261,7 @@ The Final Week will involve final code review and cleanup, completing all docume
 
 I've always been drawn to the practical side of science. Back in school, you'd find me in the lab, running experiments and helping classmates understand how chemistry and physics actually work in the real world. There was something about seeing science in action that just clicked for me in a way textbooks never could.
 
-Now I'm in my second year studying AI and Data Science at JSPM's Narhe Technical Campus, where I've built up skills in Python, data analysis, and scientific computing. I've gotten comfortable with OOP concepts and work regularly with NumPy, Pandas, Vaex, and Matplotlib.
+Now I'm in my second year studying AI and Data Science, where I've built up skills in Python, data analysis, and scientific computing. I've gotten comfortable with OOP concepts and work regularly with NumPy, Pandas, Vaex, and Matplotlib.
 
 Outside of classes, I've found two roles that have really shaped me. For the past 8 months, I've been teaching 8th and 9th graders as a STEM Instructor at CircuitCrew. There's nothing quite like the moment when a student's eyes light up watching a plasma globe or building their first DC motor. It's taught me how to break down complex ideas into something anyone can understand.
 
